@@ -54,6 +54,7 @@ Data Analyst, work with SQL, Power BI, DAX, Advanced Excel, Python, Amazon Quick
 **Action**    :Queried the campaign data using SQL for totals, averages and group-wise comparisons.
                Created KPI calculations with DAX in Power BI.
                Designed a 2-page interactive dashboard with KPI cards, charts and slicers.
+               
 **Result**    :Brought 377M impressions, 38M clicks, 8.02% conversion rate and 5.01 ROI into one dashboard.
                Found clicks spread almost evenly across companies and campaign types.
                Showed that February's 11% drop from March was mainly due to fewer days.
