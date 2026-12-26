@@ -44,6 +44,20 @@ Data Analyst, work with SQL, Power BI, DAX, Advanced Excel, Python, Amazon Quick
 ---
 ## 🚀 Projects
 
+## Digital Marketing Campaign Analysis Dashboard
+**Tech** : SQL . Power BI . Dax
+
+**Situation** : Campaign data covered 68K campaigns across 5 companies, 6 channels and 5 campaign types, making performance hard to compare.
+
+**Task**      : Build one view to compare reach, clicks, conversion rate and ROI and track monthly trends.
+
+**Action**    :Queried the campaign data using SQL for totals, averages and group-wise comparisons.
+               Created KPI calculations with DAX in Power BI.
+               Designed a 2-page interactive dashboard with KPI cards, charts and slicers.
+**Result**    :Brought 377M impressions, 38M clicks, 8.02% conversion rate and 5.01 ROI into one dashboard.
+               Found clicks spread almost evenly across companies and campaign types.
+               Showed that February's 11% drop from March was mainly due to fewer days.
+           
 ### Company Layoffs Analysis Dashboard
 **Tech:** Python · Power Bi . Power Query . Dax . Sql
 
