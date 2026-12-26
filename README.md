@@ -69,7 +69,7 @@ Data Analyst, work with SQL, Power BI, DAX, Advanced Excel, Python, Amazon Quick
 
 ## 🎓 Education
 
-**Master Of Computer Applications ** — Madanapalle Institute of Technology And Science(CGPA: 8.43)
+**Master Of Computer Applications ** — Madanapalle Institute of Technology And Science(CGPA: 8.36)
 
 ---
 
